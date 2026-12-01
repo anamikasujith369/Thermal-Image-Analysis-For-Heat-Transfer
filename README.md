@@ -47,15 +47,11 @@ The application is designed to allow users to:
 
 The web application aims to present the analysis results in an understandable format without requiring users to interact directly with the underlying Python code.
 
-*The final feature list should reflect the functions available in the completed application.*
-
 ## 5. Dataset
 
 The project uses thermal images associated with a Dell PowerEdge R720 server, representing different operating conditions.
 
 Dataset details, original source information, and access instructions are documented separately.
-
-**Note:** The original dataset will not be redistributed through this repository unless its licence explicitly permits it.
 
 ## 6. Technologies Used
 
