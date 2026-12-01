@@ -1,0 +1,23 @@
+
+THERMAL HOTSPOT DETECTION REPORT
+================================
+
+Severity       : Mild
+Risk Level     : Low
+Severity Score : 0.673425
+
+Hotspot Count  : 6
+Hotspot Area   : 2313
+Hotspot Ratio  : 0.046098
+
+Anomaly Score  : 575.553316
+Anomaly Component : 0.519426
+
+Mean Error     : 0.140892
+Maximum Error  : 1.000000
+95th Error     : 0.423845
+
+Confidence/Evidence Index :
+67.34%
+
+================================
